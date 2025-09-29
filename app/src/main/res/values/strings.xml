@@ -1,0 +1,28 @@
+<!--
+  George Charimba
+  220073465
+-->
+<resources>
+    <string name="app_name">Budget</string>
+    <string name="attention">Attention</string>
+    <string name="back_button">Back</string>
+    <string name="delete">Delete</string>
+    <string name="delete_question">Are you sure you want to delete?</string>
+    <string name="no_item_description">There is currently\nNothing in your budget.\Click on + to add.</string>
+    <string name="edit_item_title">Edit Expense</string>
+    <string name="item">Expense</string>
+    <string name="item_detail_title">Expense Details</string>
+    <string name="item_entry_title">Add Expense</string>
+    <string name="item_name_req">Expense Name*</string>
+    <string name="item_price_req">Cost</string>
+    <string name="no">No</string>
+    <string name="price">Price</string>
+    <string name="quantity_in_stock">Category</string>
+    <string name="in_stock">%d in stock</string>
+    <string name="quantity_req">Category</string>
+    <string name="save_action">Save</string>
+    <string name="yes">Yes</string>
+    <string name="required_fields">*required fields</string>
+    <string name="grand_total">Grand Total</string>
+
+</resources>

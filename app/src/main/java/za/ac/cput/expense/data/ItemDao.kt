@@ -1,0 +1,32 @@
+package za.ac.cput.expense.data
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Update
+import kotlinx.coroutines.flow.Flow
+import za.ac.cput.expense.data.Item
+
+/*
+ * This is the database access object to connect to the Budget database
+ */
+@Dao
+interface ItemDao {
+
+    @Query("SELECT * FROM items ORDER BY name ASC")
+    fun getAllItems(): Flow<List<Item>>
+
+    @Query("SELECT * FROM items WHERE id = :id")
+    fun getItem(id: Int): Flow<Item>
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insert(item: Item)
+
+    @Update
+    suspend fun update(item: Item)
+
+    @Delete
+    suspend fun delete(item: Item)
+}
